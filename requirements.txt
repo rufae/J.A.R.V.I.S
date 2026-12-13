@@ -1,6 +1,6 @@
 faster-whisper>=1.1.0
 flask>=3.0.0
-flask-socketio>=5.3.6
+flask-socketio>=5.7.2
 google-api-python-client>=2.126.0
 google-auth-oauthlib>=1.2.0
 numpy>=1.26.4
